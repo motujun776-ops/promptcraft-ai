@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101629"><title>PromptCraft AI — 提示词创作工作台</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2d;--line:#2b3854;--text:#eef3ff;--muted:#9aa9c5;--a:#a493ff;--b:#63d6c5}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#20224a 0,transparent 38%),var(--bg);color:var(--text);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1120px;margin:auto;padding:30px 20px 55px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{display:flex;align-items:center;gap:11px;font-size:20px;font-weight:800}.logo{width:40px;height:40px;border-radius:13px;background:linear-gradient(135deg,var(--a),var(--b));display:grid;place-items:center;color:#101629;font-size:23px}.tag{color:var(--muted);font-size:11px;border:1px solid var(--line);padding:6px 10px;border-radius:99px}
+.hero{margin:35px 0 25px}.eyebrow{color:var(--b);font-size:11px;font-weight:800;letter-spacing:.13em}.hero h1{font-size:clamp(32px,5vw,50px);line-height:1.1;margin:9px 0}.gradient{background:linear-gradient(90deg,#b9aaff,#68e2d0);color:transparent;background-clip:text}.hero p{color:var(--muted);max-width:720px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}.card{background:linear-gradient(180deg,#151e33,#10182a);border:1px solid var(--line);border-radius:18px;padding:21px;box-shadow:0 18px 50px #0003}.card h2{font-size:17px;margin:0 0 15px}.field{margin:13px 0}.field label{display:block;font-size:13px;color:#cbd5e8;margin-bottom:7px}.field textarea,.field select{width:100%;border:1px solid var(--line);background:#0b1324;color:var(--text);border-radius:11px;padding:12px;font:inherit;outline:none}.field textarea{min-height:122px;resize:vertical}.field textarea:focus,.field select:focus{border-color:var(--a)}.row{display:grid;grid-template-columns:1fr 1fr;gap:11px}.btn{border:0;border-radius:11px;padding:11px 15px;background:linear-gradient(110deg,var(--a),#6e9bff);color:#101629;font-weight:800;cursor:pointer}.btn.secondary{background:#24314c;color:var(--text);border:1px solid var(--line)}.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}.output{min-height:300px;white-space:pre-wrap;background:#0a1222;border:1px solid var(--line);border-radius:12px;padding:15px;color:#e4eaff}.hint{color:var(--muted);font-size:12px;margin-top:9px}.chips{display:flex;gap:7px;flex-wrap:wrap}.chip{background:#202b46;border:1px solid #354464;color:#d8e1f6;border-radius:99px;padding:6px 10px;font-size:12px;cursor:pointer}.chip:hover{border-color:var(--a)}.foot{color:#74829d;text-align:center;font-size:12px;margin-top:24px}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.row{grid-template-columns:1fr}.wrap{padding:20px 13px 40px}.tag{display:none}}
+</style></head>
+<body><main class="wrap">
+<header class="top"><div class="brand"><div class="logo">✦</div><div>PromptCraft <span style="color:var(--b)">AI</span></div></div><div class="tag">CREATIVE PROMPT STUDIO · MVP 0.1</div></header>
+<section class="hero"><div class="eyebrow">TURN IDEAS INTO PRODUCTION-READY PROMPTS</div><h1>把灵感，变成<br><span class="gradient">专业级提示词。</span></h1><p>把中文创意整理成结构清晰、可直接复制的图像生成提示词。自由组合视觉风格、镜头、构图与光线；无需注册，内容在本地浏览器处理。</p></section>
+<div class="grid">
+<section class="card"><h2>✧ 创建你的提示词</h2>
+<div class="field"><label for="idea">你的想法 / 中文描述</label><textarea id="idea" placeholder="例如：一位身穿红色刺绣汉服的成年女性，站在雨后的中式庭院里，电影感人像……"></textarea></div>
+<div class="row">
+<div class="field"><label for="style">视觉风格</label><select id="style"><option value="photorealistic cinematic photography">真人超写实摄影</option><option value="cinematic 3D render, premium visual effects">电影级 3D 渲染</option><option value="traditional Chinese fantasy concept art">中式奇幻概念艺术</option><option value="editorial fashion photography">高级时尚摄影</option><option value="anime illustration, refined details">精致动漫插画</option><option value="documentary photography, natural light">纪实自然摄影</option></select></div>
+<div class="field"><label for="ratio">画面比例</label><select id="ratio"><option value="2:3 portrait">竖版 2:3</option><option value="3:4 portrait">竖版 3:4</option><option value="9:16 vertical">手机竖屏 9:16</option><option value="1:1 square">正方形 1:1</option><option value="16:9 landscape">横版 16:9</option></select></div></div>
+<div class="row">
+<div class="field"><label for="camera">镜头 / 景别</label><select id="camera"><option>85mm portrait lens, medium full shot</option><option>35mm lens, environmental full-body shot</option><option>50mm lens, natural perspective</option><option>close-up portrait, shallow depth of field</option><option>wide establishing shot, cinematic composition</option><option>top-down overhead composition</option></select></div>
+<div class="field"><label for="light">光线氛围</label><select id="light"><option>soft cinematic key light, realistic skin texture</option><option>warm golden-hour sunlight</option><option>dramatic chiaroscuro, soft rim light</option><option>diffused window light, natural shadows</option><option>moody blue-hour lighting, subtle haze</option><option>bright clean studio lighting</option></select></div></div>
+<div class="field"><label>快速添加细节</label><div class="chips">
+<button class="chip" data-add="realistic skin texture, natural imperfections">真实质感</button><button class="chip" data-add="intricate fabric weave and embroidery details">服装细节</button><button class="chip" data-add="balanced cinematic composition, clear subject separation">电影构图</button><button class="chip" data-add="natural anatomy, realistic proportions, believable pose">自然人体</button><button class="chip" data-add="subtle atmospheric depth, refined color grading">氛围层次</button></div></div>
+<div class="actions"><button class="btn" id="generate">生成提示词</button><button class="btn secondary" id="clear">清空</button></div>
+<p class="hint">提示：描述越具体，生成结果越可控。工具不会自动调用外部图像模型。</p>
+</section>
+<section class="card"><h2>✦ 你的专业提示词</h2><div id="output" class="output">你的英文提示词会显示在这里。
+
+先输入创意，再点击「生成提示词」。</div>
+<div class="actions"><button class="btn" id="copy">复制提示词</button><button class="btn secondary" id="download">下载 TXT</button></div>
+<p class="hint" id="status" aria-live="polite">本工具为独立前端 MVP，可离线运行。</p></section>
+</div><div class="foot">PromptCraft AI · Built for creators · MVP 0.1 · No account required</div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+let extras=[];
+document.querySelectorAll('[data-add]').forEach(b=>b.addEventListener('click',()=>{extras.push(b.dataset.add);$('status').textContent='已添加：'+b.textContent;}));
+function makePrompt(){
+ const idea=$('idea').value.trim(); if(!idea){$('status').textContent='请先写下你的创意描述。';$('idea').focus();return;}
+ const style=$('style').value, ratio=$('ratio').value, camera=$('camera').value, light=$('light').value;
+ const prompt=`${idea}\n\nVisual style: ${style}.\nComposition and camera: ${camera}; ${ratio}; clear subject hierarchy and intentional framing.\nLighting: ${light}.\nQuality and detail: high fidelity, coherent materials, refined details, natural color grading, visually consistent scene${extras.length?'; '+[...new Set(extras)].join('; '):''}.\n\nAvoid: low resolution, excessive sharpening, distorted anatomy, malformed hands, duplicated features, cluttered composition, artificial plastic skin, text artifacts, watermark.`;
+ $('output').textContent=prompt;$('status').textContent='已生成。可复制或下载 TXT。';
+}
+$('generate').addEventListener('click',makePrompt);
+$('clear').addEventListener('click',()=>{$('idea').value='';$('output').textContent='你的英文提示词会显示在这里。';extras=[];$('status').textContent='已清空。';});
+$('copy').addEventListener('click',async()=>{const t=$('output').textContent;if(t.includes('会显示在这里'))return;try{await navigator.clipboard.writeText(t);$('status').textContent='已复制到剪贴板。';}catch(e){$('status').textContent='浏览器不允许自动复制，请手动选择文本复制。';}});
+$('download').addEventListener('click',()=>{const t=$('output').textContent;if(t.includes('会显示在这里'))return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/plain;charset=utf-8'}));a.download='promptcraft-prompt.txt';a.click();URL.revokeObjectURL(a.href);});
+</script></body></html>
