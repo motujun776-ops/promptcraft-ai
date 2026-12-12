@@ -5,7 +5,8 @@ A lightweight, bilingual-ready prompt-building studio for image creators. This M
 ## Features
 - Turn a Chinese creative brief into a structured English image prompt.
 - Configure visual style, aspect ratio, camera framing, and lighting.
-- Add reusable detail modifiers with one click.
+- One-click example presets (blue satin gown, tatami room, snowy coast) that fill the brief and settings for you to tweak.
+- Toggle reusable detail modifiers on and off with a clear selected state.
 - Copy the result or download it as a `.txt` file.
 - Responsive layout; works on desktop and mobile.
 - No external dependencies and no network calls.
@@ -24,5 +25,5 @@ This is a functional front-end MVP, not a generative AI service. Prompt assembly
 
 ## Project
 - Name: PromptCraft AI
-- Version: 0.1.0
+- Version: 0.2.0
 - Type: Creative productivity / prompt engineering tool
